@@ -79,10 +79,11 @@ const timeline = [
             'NEXT project - Weather App',
             'Blazor',
             'Blazor project - Weather App',
-            'Express project - Weather App'
+            'Express project - Weather App',
+            'HackerRank problem solutions'
       ],
       image: "coding-5.jpg",
-      marginTop: '6.0rem'
+      marginTop: '4.5rem'
     }
 ];
 
